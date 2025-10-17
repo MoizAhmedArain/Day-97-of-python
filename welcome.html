@@ -1,0 +1,12 @@
+{%extends "base.html"%}
+
+{%block title %} Welcome Form {% endblock %}
+
+{% block content %}
+<h2> Thankyou{{ username }} </h2>
+<p> 
+    for your feedback {{message}}
+</p>
+<blockquote>{{message}}</blockquote>
+<a href="/"> Feedback</a>
+{% endblock %}
